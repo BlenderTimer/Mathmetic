@@ -57,6 +57,8 @@ const createWindow = () => {
   mainWindow = new BrowserWindow({
     width: w,
     height: 360,
+    backgroundColor: '#0f172a',
+    show: false,
     webPreferences: {
       preload: path.join(__dirname, 'preload.js'),
       sandbox: false
@@ -72,6 +74,8 @@ const createWindow = () => {
 
   // Open the DevTools.
   if (!app.isPackaged) {mainWindow.webContents.openDevTools()};
+
+  mainWindow.once('ready-to-show', () => {mainWindow.show()});
 };
 
 app.whenReady().then(() => {

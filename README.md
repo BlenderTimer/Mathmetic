@@ -17,14 +17,19 @@ Completely free to use (even for commercial use), Mathmetic aims to be a reliabl
 
 ### New features and improvements
 *- **Optimized bootup time** - *improved the poor loading system so the software now boots around 150ms faster**
+*- **New time conversion unit `millennium`** - *added additional units to the conversion database**
+*- **New weight conversion units: `short ton`, `decigram`, `centigram`, `nanogram`, `picogram`, `femtogram`, `attogram`, `zeptogram`, `yoctogram`, `rontogram`, `quectogram`, `decagram`, `hectogram`, `gigagram`, `teragram`, `petagram`, `exagram`, `zettagram`, `yottagram`, `ronnagram`, `quettagram`** - *added additional units to the conversion database**
 
 ### Bug fixes
 
-*none*
+- **Fixed app flashing white at startup** - *set the actual window background color to the theme background color and also only show the window once the UI has loaded so it's not flashing white on startup.*
+- **Fixed precision value not fully loading at startup** - *the user-defined precision value was only loaded into some parts of the software at startup, it's now loaded everywhere as it should be.*
 
 ***Minor Code Changes***
 
-*none*
+- Added `mcg` to `microgram` variations
+- Added `mo` to `month` variations
+- Added `megagram` and `megagrams` to `tonne` variations
 
 ---
 
