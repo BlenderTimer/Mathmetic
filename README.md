@@ -16,9 +16,9 @@ Completely free to use (even for commercial use), Mathmetic aims to be a reliabl
 ***NOTE:** These updates may not yet be available in the current build. You can view all the updates of the latest version [here](https://github.com/BlenderTimer/Mathmetic/releases/latest).*
 
 ### New features and improvements
-*- **Optimized bootup time** - *improved the poor loading system so the software now boots around 150ms faster**
-*- **New time conversion unit `millennium`** - *added additional units to the conversion database**
-*- **New weight conversion units: `short ton`, `decigram`, `centigram`, `nanogram`, `picogram`, `femtogram`, `attogram`, `zeptogram`, `yoctogram`, `rontogram`, `quectogram`, `decagram`, `hectogram`, `gigagram`, `teragram`, `petagram`, `exagram`, `zettagram`, `yottagram`, `ronnagram`, `quettagram`** - *added additional units to the conversion database**
+- **Optimized bootup time** - *improved the poor loading system so the software now boots around 150ms faster*
+- **New time conversion unit `millennium`** - *added additional units to the conversion database*
+- **New weight conversion units: `short ton`, `decigram`, `centigram`, `nanogram`, `picogram`, `femtogram`, `attogram`, `zeptogram`, `yoctogram`, `rontogram`, `quectogram`, `decagram`, `hectogram`, `gigagram`, `teragram`, `petagram`, `exagram`, `zettagram`, `yottagram`, `ronnagram`, `quettagram`** - *added additional units to the conversion database*
 
 ### Bug fixes
 
